@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>HAREM photobooth</title>
+<meta name="claude:search" content="HAREM is an online photobooth. Take a run of webcam shots with a countdown or add your own photos, pick a layout, paper, photo frame and filter, drag on stickers, and download the finished photo strip. Bright retro-pop look with gingham, polka dots and die-cut stickers.">
+<meta name="description" content="HAREM is a free online photobooth. Snap a strip, dress it up, keep it.">
+<meta name="theme-color" content="#1f8bff">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='16' fill='%230c5aa6'/%3E%3Ccircle cx='16' cy='16' r='12' fill='%23f8efd9'/%3E%3Ccircle cx='16' cy='16' r='8' fill='%23d13a58'/%3E%3Ccircle cx='19' cy='13' r='2.5' fill='%23fff'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="css/fonts.css">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body data-view="home">
+
+<!-- Landing -->
+<main class="view home" id="view-home">
+  <div class="gingham" aria-hidden="true"></div>
+  <div class="poster">
+    <i class="spot s1"></i><i class="spot s2"></i><i class="spot s3"></i><i class="spot s4"></i><i class="spot s5"></i>
+
+    <h1 class="logo"><span class="sr">HAREM</span><span data-logo></span></h1>
+    <p class="ribbon">Online photobooth</p>
+
+    <p class="tagline"><span class="cut" data-t="Squeeze in,">Squeeze in,</span><span class="cut" data-t="look cute,">look cute,</span><span class="cut" data-t="keep the strip!">keep the strip!</span></p>
+
+    <button class="start" data-go="booth" type="button">Start Photobooth</button>
+
+    <button class="hero" data-go="booth" type="button" aria-label="Step into the photobooth">
+      <svg viewBox="0 0 520 640" aria-hidden="true">
+        <defs>
+          <pattern id="gg" width="44" height="44" patternUnits="userSpaceOnUse"><rect width="44" height="44" fill="#fff"/><path d="M0 0H22V44H0Z" fill="#1f8bff" opacity=".5"/><path d="M0 0H44V22H0Z" fill="#1f8bff" opacity=".5"/></pattern>
+          <pattern id="sock" width="20" height="22" patternUnits="userSpaceOnUse"><rect width="20" height="22" fill="#f8efd9"/><rect width="20" height="11" fill="#aeca4c"/></pattern>
+          <clipPath id="door"><path d="M262 520V236Q262 150 358 150Q454 150 454 236V520Z"/></clipPath>
+          <g id="shell"><rect x="36" y="112" width="448" height="414" rx="34"/><rect x="92" y="28" width="336" height="112" rx="56"/><rect x="24" y="506" width="472" height="44" rx="16"/></g>
+        </defs>
+        <use href="#shell" fill="#0c5aa6" stroke="#0c5aa6" stroke-width="42" stroke-linejoin="round"/>
+        <use href="#shell" fill="#f8efd9" stroke="#f8efd9" stroke-width="22" stroke-linejoin="round"/>
+        <rect x="36" y="112" width="448" height="414" rx="34" fill="#d2402a"/>
+        <rect x="24" y="506" width="472" height="44" rx="16" fill="#b3174f"/>
+        <rect x="92" y="28" width="336" height="112" rx="56" fill="#ecd84c"/>
+        <rect x="106" y="42" width="308" height="84" rx="42" fill="none" stroke="#d2402a" stroke-width="7" stroke-linecap="round" stroke-dasharray="0 17.6" class="bulbs"/>
+        <text x="260" y="103" text-anchor="middle" font-family="Shrikhand" font-size="54" fill="#d2402a">Photos</text>
+
+        <path d="M262 520V236Q262 150 358 150Q454 150 454 236V520Z" fill="#1c1a3a" stroke="#f8efd9" stroke-width="12"/>
+        <g clip-path="url(#door)">
+          <rect x="250" y="140" width="220" height="250" fill="#ecd84c"/>
+          <g class="pals"><g data-art="cat" transform="translate(252 236) scale(1.12)"></g><g data-art="daisy" transform="translate(328 196) scale(1.08)"></g><g data-art="mushroom" transform="translate(330 280) scale(.98)"></g></g>
+          <rect x="250" y="384" width="220" height="140" fill="#1c1a3a"/>
+          <rect x="292" y="414" width="130" height="18" rx="9" fill="#ee7f31"/><rect x="349" y="430" width="16" height="96" fill="#ee7f31"/>
+          <g class="curtain"><path d="M384 140H470V402Q460 412 449 402Q438 412 427 402Q416 412 405 402Q394 412 384 402Z" fill="url(#gg)"/><path d="M406 150V400M428 150V400M449 150V400" stroke="#0c5aa6" stroke-width="3" opacity=".35"/></g>
+        </g>
+        <g class="legs"><path d="M318 432V528" stroke="url(#sock)" stroke-width="26"/><path d="M390 432V528" stroke="url(#sock)" stroke-width="26"/>
+          <path d="M328 516Q334 548 314 552Q276 562 270 544Q270 532 300 524Z" fill="#d2402a" stroke="#1c1a3a" stroke-width="5" stroke-linejoin="round"/><path d="M380 516Q374 548 394 552Q432 562 438 544Q438 532 408 524Z" fill="#d2402a" stroke="#1c1a3a" stroke-width="5" stroke-linejoin="round"/></g>
+
+        <rect x="66" y="166" width="164" height="136" rx="24" fill="#90cffd" stroke="#f8efd9" stroke-width="10"/>
+        <circle cx="148" cy="234" r="48" fill="#f8efd9"/><circle cx="148" cy="234" r="38" fill="#0c5aa6"/><circle cx="148" cy="234" r="20" fill="#ecd84c"/><circle cx="162" cy="220" r="8" fill="#fff"/>
+        <circle cx="206" cy="188" r="9" fill="#d2402a" class="rec"/>
+        <rect x="80" y="326" width="136" height="26" rx="13" fill="#1c1a3a"/>
+        <g class="drop"><rect x="98" y="340" width="100" height="262" fill="#fff" stroke="#0c5aa6" stroke-width="5"/>
+          <rect x="107" y="350" width="82" height="68" fill="#f79ac0"/><rect x="107" y="426" width="82" height="68" fill="#aeca4c"/><rect x="107" y="502" width="82" height="68" fill="#1f8bff"/>
+          <g data-art="cherry" transform="translate(116 352) scale(.64)"></g><g data-art="star" transform="translate(116 428) scale(.64)"></g><g data-art="heart" transform="translate(116 504) scale(.64)"></g>
+          <text x="148" y="592" text-anchor="middle" font-family="Shrikhand" font-size="17" fill="#b3174f">harem</text></g>
+        <path d="M80 339Q80 326 93 326H203Q216 326 216 339Z" fill="#1c1a3a"/>
+      </svg>
+    </button>
+
+    <nav class="stickernav" aria-label="Main">
+      <button class="nav-layout" data-open="layouts" type="button"><span class="minis" data-minis></span><b>Pick a layout</b></button>
+      <button class="nav-how" data-open="how" type="button">
+        <svg viewBox="0 0 220 130" aria-hidden="true"><g id="cl"><path d="M44 112A32 32 0 0 1 34 52A34 34 0 0 1 84 28A40 40 0 0 1 152 30A32 32 0 0 1 192 62A27 27 0 0 1 182 112Z" fill="#f8efd9" stroke="#1f8bff" stroke-width="9" stroke-linejoin="round"/></g></svg><b>How it works</b></button>
+      <button class="nav-own" data-open="upload" type="button"><canvas data-sticker="camera" width="200" height="200"></canvas><b>Use my own photos</b></button>
+    </nav>
+
+    <canvas class="deco d1" data-sticker="cherry" width="260" height="260" aria-hidden="true"></canvas>
+    <canvas class="deco d2" data-sticker="butterfly" width="260" height="260" aria-hidden="true"></canvas>
+    <canvas class="deco d3" data-sticker="phone" width="260" height="260" aria-hidden="true"></canvas>
+    <canvas class="deco d4" data-sticker="lemon" width="260" height="260" aria-hidden="true"></canvas>
+    <p class="promise">Memories to keep,<br>one strip<br>at a time.</p>
+    <p class="bubble">Say cherry!</p>
+    <p class="beads" aria-hidden="true" data-beads="SNAP*DRESS UP*KEEP"></p>
+  </div>
+</main>
+
+<!-- Shared header for the three rooms -->
+<header class="bar">
+  <button class="barlogo" data-go="home" type="button" aria-label="HAREM home"><span data-logo></span></button>
+  <nav class="steps" aria-label="Steps">
+    <button data-go="booth" type="button">Snap</button><button data-go="decorate" type="button">Dress up</button><button data-go="print" type="button">Keep</button>
+  </nav>
+  <button class="help" data-open="how" type="button" aria-label="How it works">?</button>
+</header>
+
+<!-- Room 1: the booth -->
+<main class="view booth" id="view-booth">
+  <h2 class="sr">Take your photos</h2>
+  <section class="side layouts-side" aria-label="Layout"><h3>Layout</h3><div class="layoutlist" data-layouts></div></section>
+
+  <section class="machine" aria-label="Camera">
+    <div class="stage" id="stage">
+      <canvas id="live" aria-label="Live camera preview" role="img"></canvas>
+      <video id="video" playsinline muted aria-hidden="true" tabindex="-1"></video>
+      <div class="notice" id="notice" hidden>
+        <canvas data-sticker="phone" width="200" height="200" aria-hidden="true"></canvas>
+        <h3 id="noticeTitle"></h3><p id="noticeText"></p>
+        <div class="row"><button class="btn yellow" id="retryCam" type="button">Try again</button><button class="btn" data-open="upload" type="button">Add photos</button></div>
+      </div>
+      <p class="count" id="count" aria-hidden="true"></p>
+      <p class="shotno" id="shotno"></p>
+      <div class="flash" id="flash"></div>
+    </div>
+    <div class="controls">
+      <fieldset class="seg"><legend>Countdown</legend>
+        <label><input type="radio" name="timer" value="3" checked><span>3s</span></label><label><input type="radio" name="timer" value="5"><span>5s</span></label><label><input type="radio" name="timer" value="10"><span>10s</span></label>
+      </fieldset>
+      <button class="shutter" id="shutter" type="button"><i></i><b id="shutterText">Take 4 photos</b></button>
+      <fieldset class="seg"><legend>Each press</legend>
+        <label><input type="radio" name="mode" value="all" checked><span>Whole set</span></label><label><input type="radio" name="mode" value="one"><span>One shot</span></label>
+      </fieldset>
+    </div>
+    <div class="tools">
+      <button class="chip" id="mirror" type="button" aria-pressed="true">Mirror</button>
+      <button class="chip" id="sound" type="button" aria-pressed="true">Sound</button>
+      <button class="chip" id="switchCam" type="button" hidden>Switch camera</button>
+      <button class="chip" data-open="upload" type="button">Add photos</button>
+    </div>
+    <div class="filters" data-filters role="group" aria-label="Filter"></div>
+  </section>
+
+  <section class="side tray-side" aria-label="Your photos"><h3>Your photos</h3><div class="tray" data-tray></div>
+    <button class="btn yellow big" id="toDecorate" data-go="decorate" type="button" disabled>Dress it up</button></section>
+</main>
+
+<!-- Room 2: decorate -->
+<main class="view decorate" id="view-decorate">
+  <h2 class="sr">Dress up your strip</h2>
+  <section class="table" aria-label="Strip preview">
+    <div class="preview" id="preview"><canvas id="strip" role="img" aria-label="Your photo strip"></canvas>
+      <div class="grip" id="grip" hidden tabindex="0" role="group" aria-label="Selected sticker. Arrow keys move it, plus and minus resize, square brackets turn, Delete removes.">
+        <button id="gripDel" type="button" aria-label="Remove sticker">×</button><span id="gripTurn" title="Drag to resize and turn"></span></div>
+    </div>
+  </section>
+  <section class="drawer" aria-label="Decorations">
+    <div class="tabs" role="tablist" aria-label="Decorations">
+      <button role="tab" id="t-stickers" aria-controls="p-stickers">Stickers</button><button role="tab" id="t-paper" aria-controls="p-paper">Paper</button><button role="tab" id="t-frame" aria-controls="p-frame">Frame</button><button role="tab" id="t-filter" aria-controls="p-filter">Filter</button><button role="tab" id="t-photos" aria-controls="p-photos">Photos</button><button role="tab" id="t-words" aria-controls="p-words">Words</button>
+    </div>
+    <div class="panel" role="tabpanel" id="p-stickers" aria-labelledby="t-stickers"><p>Tap to add, then drag it into place.</p><div class="stickers" id="stickerList"></div><button class="chip" id="clearStickers" type="button">Peel off all stickers</button></div>
+    <div class="panel" role="tabpanel" id="p-paper" aria-labelledby="t-paper"><p>The paper behind your photos.</p><div class="swatches" id="paperList"></div></div>
+    <div class="panel" role="tabpanel" id="p-frame" aria-labelledby="t-frame"><p>The shape each photo is cut to.</p><div class="swatches" id="frameList"></div></div>
+    <div class="panel" role="tabpanel" id="p-filter" aria-labelledby="t-filter"><p>Goes on every photo in the strip.</p><div class="filters" data-filters role="group" aria-label="Filter"></div></div>
+    <div class="panel" role="tabpanel" id="p-photos" aria-labelledby="t-photos"><p>Change the layout, or swap out a photo.</p><div class="layoutlist" data-layouts></div><div class="tray wide" data-tray></div></div>
+    <div class="panel" role="tabpanel" id="p-words" aria-labelledby="t-words"><label class="field">Caption<input id="caption" maxlength="28" autocomplete="off" placeholder="best day ever"></label>
+      <label class="check"><input type="checkbox" id="date" checked><span>Stamp today’s date</span></label></div>
+    <div class="row foot"><button class="btn" id="undo" type="button" disabled>Undo</button><button class="btn yellow big" data-go="print" type="button">Print my strip</button></div>
+  </section>
+</main>
+
+<!-- Room 3: print -->
+<main class="view print" id="view-print">
+  <section class="printer" aria-label="Finished strip"><div class="slot" aria-hidden="true"></div><div class="outfeed"><canvas id="final" role="img" aria-label="Your finished photo strip"></canvas></div></section>
+  <section class="keep">
+    <h2 class="tagline"><span class="cut" data-t="Fresh out">Fresh out</span><span class="cut" data-t="the slot!">the slot!</span></h2>
+    <p>Save it now. HAREM doesn’t keep a copy, so it’s gone once you close this page.</p>
+    <button class="start" id="download" type="button">Download strip</button>
+    <div class="row"><button class="btn" id="share" type="button" hidden>Share</button><button class="btn" data-go="decorate" type="button">Keep decorating</button><button class="btn" id="again" type="button">Start a new strip</button></div>
+  </section>
+</main>
+
+<dialog id="how" aria-labelledby="howT"><h2 id="howT">How it works</h2>
+  <ol><li><b>Snap.</b> Pick a layout and press the big button. HAREM counts down before every photo.</li><li><b>Dress up.</b> Choose paper, a frame and a filter, then drag on stickers and add a caption.</li><li><b>Keep.</b> Print your strip and download it as a PNG image.</li></ol>
+  <p>In the booth, the space bar takes a photo. Everything happens in your browser and nothing is uploaded.</p>
+  <div class="row"><button class="btn yellow" data-close type="button">Got it</button></div></dialog>
+<dialog id="layouts" aria-labelledby="layT"><h2 id="layT">Pick a layout</h2><div class="layoutlist" data-layouts></div>
+  <div class="row"><button class="btn yellow" data-close data-go="booth" type="button">Into the booth</button><button class="btn" data-close type="button">Close</button></div></dialog>
+
+<input type="file" id="file" accept="image/*" multiple hidden>
+<div class="drapes" id="drapes" aria-hidden="true"><i></i><i></i></div>
+<p class="toast" id="toast" role="status"></p>
+<p class="sr" id="live-region" aria-live="assertive"></p>
+
+<script src="js/art.js"></script>
+<script src="js/filters.js"></script>
+<script src="js/strip.js"></script>
+<script src="js/camera.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>
