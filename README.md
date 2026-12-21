@@ -27,3 +27,7 @@ Upload the folder to any host with https, such as GitHub Pages. Browsers block c
 | `js/app.js` | Navigation, capturing, decorating, saving |
 
 To add a sticker, paper, frame, filter or layout, add one entry to its list. The buttons appear by themselves.
+
+## Booth for two
+Press **Invite a friend**, send the link, and keep the page open. Both people need the live https site; a `localhost` link only works on the same computer.
+The two browsers connect directly with [PeerJS](https://peerjs.com) (MIT, in `js/vendor`). Its free public server introduces them and may relay the encrypted connection. The code is in `js/duo.js`.

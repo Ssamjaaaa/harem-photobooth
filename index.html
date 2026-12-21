@@ -77,7 +77,7 @@
     <canvas class="deco d3" data-sticker="phone" width="260" height="260" aria-hidden="true"></canvas>
     <canvas class="deco d4" data-sticker="lemon" width="260" height="260" aria-hidden="true"></canvas>
     <p class="promise">Memories to keep,<br>one strip<br>at a time.</p>
-    <p class="bubble">Say cherry!</p>
+    <button class="bubble" data-open="duo" type="button">Bring a friend!</button>
     <p class="beads" aria-hidden="true" data-beads="SNAP*DRESS UP*KEEP"></p>
   </div>
 </main>
@@ -99,7 +99,7 @@
   <section class="machine" aria-label="Camera">
     <div class="stage" id="stage">
       <canvas id="live" aria-label="Live camera preview" role="img"></canvas>
-      <video id="video" playsinline muted aria-hidden="true" tabindex="-1"></video>
+      <video id="video" playsinline muted aria-hidden="true" tabindex="-1"></video><video id="friend" playsinline muted aria-hidden="true" tabindex="-1"></video>
       <div class="notice" id="notice" hidden>
         <canvas data-sticker="phone" width="200" height="200" aria-hidden="true"></canvas>
         <h3 id="noticeTitle"></h3><p id="noticeText"></p>
@@ -119,6 +119,7 @@
       </fieldset>
     </div>
     <div class="tools">
+      <button class="chip duochip" data-open="duo" type="button">Invite a friend</button>
       <button class="chip" id="mirror" type="button" aria-pressed="true">Mirror</button>
       <button class="chip" id="sound" type="button" aria-pressed="true">Sound</button>
       <button class="chip" id="switchCam" type="button" hidden>Switch camera</button>
@@ -168,8 +169,25 @@
 
 <dialog id="how" aria-labelledby="howT"><h2 id="howT">How it works</h2>
   <ol><li><b>Snap.</b> Pick a layout and press the big button. HAREM counts down before every photo.</li><li><b>Dress up.</b> Choose paper, a frame and a filter, then drag on stickers and add a caption.</li><li><b>Keep.</b> Print your strip and download it as a PNG image.</li></ol>
-  <p>In the booth, the space bar takes a photo. Everything happens in your browser and nothing is uploaded.</p>
+  <p>In the booth, the space bar takes a photo. Your photos stay in your browser. In a booth for two, they’re also sent to your friend, and to nobody else.</p>
   <div class="row"><button class="btn yellow" data-close type="button">Got it</button></div></dialog>
+<dialog id="duo" aria-labelledby="duoT"><h2 id="duoT">Booth for two</h2>
+  <div data-duo="off">
+    <p id="duoIntro">Take a strip together from two different places. You each use your own camera and stand side by side in every photo.</p>
+    <div class="row"><button class="btn yellow big" id="duoOpen" type="button">Open a booth</button></div>
+    <form id="duoJoin"><label class="field">Got a code from a friend?<input id="duoCode" maxlength="6" autocomplete="off" autocapitalize="characters" spellcheck="false" placeholder="ABC234"></label><button class="btn" type="submit">Join</button></form>
+  </div>
+  <div data-duo="waiting">
+    <p>Send this link to your friend and keep this page open.</p>
+    <p class="code" id="duoShown" aria-label="Booth code"></p>
+    <div class="row"><button class="btn yellow" id="duoCopy" type="button">Copy link</button><button class="btn" id="duoShare" type="button" hidden>Share link</button></div>
+    <p class="linktext" id="duoLink"></p>
+    <p>Waiting for your friend…</p>
+  </div>
+  <div data-duo="joining"><p>Joining booth <b id="duoTarget"></b>…</p></div>
+  <div data-duo="on"><p>You’re in the booth together. Either of you can press the button, and you both dress up the same strip. There’s no sound, so call each other if you want to talk.</p></div>
+  <p class="problem" id="duoProblem" role="status"></p>
+  <div class="row"><button class="btn" data-close type="button">Close</button><button class="btn" id="duoLeave" type="button">Leave booth for two</button></div></dialog>
 <dialog id="layouts" aria-labelledby="layT"><h2 id="layT">Pick a layout</h2><div class="layoutlist" data-layouts></div>
   <div class="row"><button class="btn yellow" data-close data-go="booth" type="button">Into the booth</button><button class="btn" data-close type="button">Close</button></div></dialog>
 
@@ -182,6 +200,7 @@
 <script src="js/filters.js"></script>
 <script src="js/strip.js"></script>
 <script src="js/camera.js"></script>
+<script src="js/duo.js"></script>
 <script src="js/app.js"></script>
 </body>
 </html>

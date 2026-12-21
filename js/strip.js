@@ -23,13 +23,21 @@ function drawCover(ctx, src, x, y, w, h) {
   ctx.drawImage(src, (sw - w / k) / 2, (sh - h / k) / 2, w / k, h / k, x, y, w, h);
 }
 
+/* A duo shot keeps two pictures, one per person, so every layout can seat them side by side. */
+function drawShot(ctx, shot, x, y, w, h) {
+  if (!shot.parts) return drawCover(ctx, shot.canvas, x, y, w, h);
+  shot.parts.forEach((p, i) => drawCover(ctx, p, x + i * w / 2, y, w / 2, h));
+  drawSeam(ctx, x, y, w, h);
+}
+function drawSeam(ctx, x, y, w, h) { ctx.fillStyle = INK.cream; ctx.fillRect(x + w / 2 - w * .006, y, w * .012, h); }
+
 const photoCache = new Map();
 function filteredPhoto(shot, w, h, filter) {
   const key = [shot.id, w, h, filter].join();
   if (!photoCache.has(key)) {
     if (photoCache.size > 36) photoCache.delete(photoCache.keys().next().value);
     const c = makeCanvas(w, h), ctx = c.getContext('2d', { willReadFrequently: true });
-    drawCover(ctx, shot.canvas, 0, 0, w, h);
+    drawShot(ctx, shot, 0, 0, w, h);
     applyFilter(ctx, w, h, filter);
     photoCache.set(key, c);
   }
